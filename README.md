@@ -51,6 +51,7 @@ This repo focuses on live, practical programs that help early-stage teams build 
 - **Supabase for Startups** – Postgres + auth + storage credits for startups choosing Supabase as their backend.  
 - **Overloop CLI** – AI-powered outbound engine for startups. Source prospects from 450M+ contacts, launch email + LinkedIn campaigns, and manage conversations from the terminal. JSON output, agent‑native. Plans from \$69/mo.  
 - **Signals CLI** – Intent signal monitoring CLI for startups. Track LinkedIn engagers, keyword posters, job changers, and funding events with JSON output for agent pipelines.  
+- **[VERNOT Cloud for Startups](https://cipherandrow.com/startups)** – Up to $23,940 in free receipts for 12 months. Signed limits, controls and receipts for AI agents that work with other companies.  
 
 ---
 
